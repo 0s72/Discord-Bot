@@ -1,61 +1,76 @@
 # Privacy Policy
 
-**Last updated:** September 26, 2026
+**Last updated:** November 28, 2026
 
-This Privacy Policy explains how the Codium Discord bot (the "Bot"), operated for **getcodium.xyz** ("we", "us", "our"), collects, uses, and stores information in connection with its features: **Announcement**, **Ticket**, and **Auto Role**.
+This Privacy Policy explains how the Codium Discord bot (the "Bot"), operated for **getcodium.xyz** ("we", "us", "our"), collects, uses, and stores information. The Bot is a private bot used only in the official CODIUM Discord server.
 
-## 1. Information We Collect
+## 1. Features Covered
 
-To provide the Bot's features, we may collect and store the following data:
+- **Tickets**: support and payment ticket channels, automatic closing of idle or unpaid tickets, and ticket transcripts.
+- **Supporter Access**: granting and removing the Supporter role for purchases made on getcodium.xyz and for server boosts, and sending access details by direct message.
+- **Notification Roles**: self-assignable roles through buttons.
+- **Role Badges**: badges shown in our products for members holding certain community roles (for example Content Creator or Staff).
+- **Game Requests**: counting which games members request in our game request channel.
+- **Staff Activity**: check-in, absence, and weekly activity reports for staff members.
+- **Announcements**: update posts, alerts, and sticky information messages.
 
-- **Discord identifiers**: User ID, username, server (guild) ID, channel ID, and role ID.
-- **Ticket content**: Messages sent within ticket channels/threads created by the Ticket feature, for the purpose of providing support and maintaining a record of the interaction.
-- **Role assignment data**: Records of which roles were assigned to which user ID via the Auto Role feature, and the trigger that caused the assignment (e.g. join event, reaction, verification).
-- **Announcement metadata**: Which channel an announcement was sent to and by whom (admin/moderator user ID), for audit purposes.
+## 2. Information We Collect
 
-We do **not** collect passwords, payment information, or Discord account credentials. We do not access private messages outside of channels the Bot is explicitly added to or ticket channels it creates.
+- **Discord identifiers**: user ID, username, server ID, channel ID, message ID, and role IDs.
+- **Ticket data**: the ticket opener, ticket status, and the messages sent inside ticket channels.
+- **Supporter data**: Supporter status, source (purchase or server boost), number of boosts, and expiry date.
+- **Payment records**: order ID, plan, amount, and payment status received from our payment providers. We never receive or store card numbers, bank credentials, or e-wallet credentials.
+- **Game request data**: messages posted in the game request channel are read to extract the requested game names. Only the game names and request counts are kept.
+- **Staff activity data**: check-in and absence records and activity counts for members with staff roles.
+- **Role badge data**: the user IDs of members who hold badge roles.
 
-## 2. How We Use Information
+We do not collect passwords or Discord account credentials. The Bot does not read direct messages sent to other users and only reads message content in ticket channels and the game request channel.
+
+## 3. How We Use Information
 
 Collected data is used only to:
 
-- Operate core features (creating tickets, assigning roles, sending announcements).
-- Troubleshoot and maintain the Bot's reliability.
-- Prevent abuse, spam, or violations of our Terms of Service.
+- Operate the features listed in Section 1.
+- Keep roles consistent, such as removing Supporter-only roles when Supporter access expires.
+- Provide support and resolve payment disputes.
+- Troubleshoot the Bot and prevent abuse, spam, or violations of our Terms of Service.
 
-We do not sell, rent, or share your data with third parties for advertising or marketing purposes.
+We do not sell, rent, or share your data for advertising or marketing. Message content is never used to train machine learning or AI models.
 
-## 3. Data Storage & Security
+## 4. Data Storage and Security
 
-- Data is stored on infrastructure we operate and secure using standard access controls, firewalling, and monitoring.
-- We take reasonable technical measures to protect stored data from unauthorized access, but no system can be guaranteed 100% secure.
-- Ticket content may be retained for a limited period after a ticket is closed for record-keeping/support quality purposes, then deleted or anonymized.
+- Data is stored on infrastructure we operate, protected with access controls and firewalling.
+- Automated tasks run on our own automation service, which may keep short-lived processing logs for troubleshooting.
+- Ticket transcripts are posted to a private staff-only channel inside our Discord server.
+- No system is 100% secure, but we take reasonable measures to protect stored data.
 
-## 4. Data Retention
+## 5. Data Retention
 
-- Role assignment and announcement metadata are retained for as long as the Bot remains in your server, or until removed by a server administrator.
-- Ticket transcripts are retained for a limited period (e.g. up to 30 days) after closure, unless a shorter/longer period is required for support or legal purposes.
-- If the Bot is removed from a server, associated server-specific data will be deleted within a reasonable period, except where retention is required for legal or security reasons.
+- Ticket transcripts are kept in the private staff channel until they are deleted by staff.
+- Supporter and payment records are kept while your Supporter access is active and afterwards for support and dispute purposes.
+- Staff activity data is kept while the member holds a staff role.
+- Role badge data is updated automatically and removed when the member loses the role or leaves the server.
+- Game request data is kept only as game names and counts, without message content.
 
-## 5. Your Rights
+## 6. Your Rights
 
 You may request:
 
-- **Access** to data we hold about you (by Discord user ID).
-- **Deletion** of your data, subject to any legal or legitimate operational retention needs (e.g. active tickets, abuse investigations).
+- **Access** to the data we hold about you, by Discord user ID.
+- **Deletion** of your data, except where retention is needed for active tickets, payment disputes, or abuse investigations.
 
-To make a request, contact us using the details in Section 8.
+To make a request, contact us using the details in Section 9.
 
-## 6. Children's Privacy
+## 7. Children's Privacy
 
-The Bot is not directed at children under the age required by Discord's own Terms of Service. We do not knowingly collect data from users who do not meet Discord's minimum age requirement.
+The Bot is not directed at children under the minimum age required by Discord's Terms of Service. We do not knowingly collect data from users who do not meet that requirement.
 
-## 7. Changes to This Policy
+## 8. Changes to This Policy
 
-We may update this Privacy Policy from time to time. Material changes will be reflected by updating the "Last updated" date above. Continued use of the Bot after changes are posted constitutes acceptance of the revised policy.
+We may update this Privacy Policy from time to time. Changes are reflected by updating the "Last updated" date above. Continued use of the Bot after changes are posted means you accept the revised policy.
 
-## 8. Contact
+## 9. Contact
 
-For privacy-related questions or data requests, contact us at:
+For privacy questions or data requests, contact us at:
 
 **[discord.com/users/673900564102512680]** or via our support server: **[https://discord.gg/4anwdF8wF6]**
